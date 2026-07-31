@@ -30,35 +30,38 @@ export function DigitalPalaceIntro() {
 
               {/* Far wall — bay windows + garden promise */}
               <div className="hall__back">
-                <div className="garden" aria-hidden="true">
-                  <div className="garden__sky" />
-                  <div className="garden__haze" />
-                  <div className="garden__horizon" />
-                  <div className="garden__lawn" />
-                  <div className="garden__path" />
-                  <div className="garden__fountain">
-                    <span className="garden__basin" />
-                    <span className="garden__plume" />
-                    <span className="garden__spray" />
-                  </div>
-                  <div className="garden__cypress garden__cypress--1" />
-                  <div className="garden__cypress garden__cypress--2" />
-                  <div className="garden__cypress garden__cypress--3" />
-                  <div className="garden__cypress garden__cypress--4" />
-                  <div className="garden__flora garden__flora--left" />
-                  <div className="garden__flora garden__flora--right" />
-                  <div className="garden__bloom garden__bloom--a" />
-                  <div className="garden__bloom garden__bloom--b" />
-                  <div className="garden__bloom garden__bloom--c" />
-                </div>
-
                 <div className="hall__bay">
+                  <div className="garden" aria-hidden="true">
+                    <div className="garden__sky" />
+                    <div className="garden__haze" />
+                    <div className="garden__horizon" />
+                    <div className="garden__lawn" />
+                    <div className="garden__path" />
+                    <div className="garden__fountain">
+                      <span className="garden__stem" />
+                      <span className="garden__basin garden__basin--upper" />
+                      <span className="garden__basin" />
+                      <span className="garden__plume" />
+                      <span className="garden__spray" />
+                    </div>
+                    <div className="garden__cypress garden__cypress--1" />
+                    <div className="garden__cypress garden__cypress--2" />
+                    <div className="garden__cypress garden__cypress--3" />
+                    <div className="garden__cypress garden__cypress--4" />
+                    <div className="garden__flora garden__flora--left" />
+                    <div className="garden__flora garden__flora--right" />
+                    <div className="garden__bloom garden__bloom--a" />
+                    <div className="garden__bloom garden__bloom--b" />
+                    <div className="garden__bloom garden__bloom--c" />
+                  </div>
                   <div className="hall__mullion hall__mullion--v hall__mullion--v1" />
                   <div className="hall__mullion hall__mullion--v hall__mullion--v2" />
                   <div className="hall__mullion hall__mullion--h" />
                   <div className="hall__sill" />
                   <div className="hall__glass-sheen" />
                 </div>
+
+                <div className="hall__apron" />
 
                 <div className="curtain curtain--left">
                   <span className="curtain__panel" />
