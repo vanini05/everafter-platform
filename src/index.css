@@ -1,0 +1,45 @@
+:root {
+  --ivory: #f7f2e8;
+  --ivory-soft: #fff8ef;
+  --champagne: #c9a96e;
+  --champagne-light: #e0c891;
+  --champagne-deep: #a8894f;
+  --eucalyptus: #7f9d90;
+  --eucalyptus-soft: #a8c0b4;
+  --crystal: rgba(255, 255, 255, 0.55);
+  --ink: #0a0908;
+  --warm-light: #ffe8c2;
+  --marble: #f3ebe0;
+  --marble-vein: #e4d5c2;
+
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--ink);
+}
+
+body {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  color: var(--ivory);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
